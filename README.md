@@ -4,6 +4,8 @@
 
 **An interactive computational astrophysics laboratory for exploring supermassive black holes, Hawking radiation, black-hole thermodynamics, cosmic evolution, and the physics of extreme gravitational environments.**
 
+![](https://github.com/lucylow/Supermassive-black-hole-hawking-radiation/blob/main/1.png?raw=true)
+
 <p align="center">
   <img src="docs/assets/horizon-lab-banner.png" alt="Horizon Lab — Black Hole Evaporation and Scale Explorer" width="100%" />
 </p>
